@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Data Reconciliation Simulator",
+  "description": "An interactive data reconciliation platform tackling the 4 corporate merger traps: 100k scale optimization, regex log extraction, time-series forex forward-filling, and SQL SCD window functions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
